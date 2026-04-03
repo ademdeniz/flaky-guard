@@ -179,5 +179,5 @@ Works with any framework that outputs JUnit XML: **TestNG**, **pytest**, **Jest*
 ## Author
 
 **Adem Garic** — SDET / QA Engineer
-4+ years in mobile and web test automation (Appium, Selenium, Jenkins, BrowserStack)
+4+ years in mobile and web test automation (Appium, Selenium, Playwright, Jenkins, BrowserStack)
 [LinkedIn](https://linkedin.com/in/adem-garic-sdet-qa) · [GitHub](https://github.com/ademdeniz)
