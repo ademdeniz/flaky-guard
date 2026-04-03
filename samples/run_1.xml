@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.LoginTests" tests="4" failures="1" errors="0" skipped="0" time="12.3">
+  <testcase name="testLoginWithValidCredentials" classname="com.example.LoginTests" time="2.1"/>
+  <testcase name="testLoginWithInvalidPassword"  classname="com.example.LoginTests" time="1.8"/>
+  <testcase name="testLogout"                    classname="com.example.LoginTests" time="3.2"/>
+  <testcase name="testSessionTimeout"            classname="com.example.LoginTests" time="5.2">
+    <failure type="org.openqa.selenium.NoSuchElementException" message="Unable to locate element: #session-banner">
+      Expected session timeout banner to appear but element was not found.
+      Selector: #session-banner
+    </failure>
+  </testcase>
+</testsuite>

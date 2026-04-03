@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.LoginTests" tests="4" failures="0" errors="0" skipped="0" time="10.8">
+  <testcase name="testLoginWithValidCredentials" classname="com.example.LoginTests" time="2.1"/>
+  <testcase name="testLoginWithInvalidPassword"  classname="com.example.LoginTests" time="1.8"/>
+  <testcase name="testLogout"                    classname="com.example.LoginTests" time="2.7"/>
+  <testcase name="testSessionTimeout"            classname="com.example.LoginTests" time="4.2"/>
+</testsuite>

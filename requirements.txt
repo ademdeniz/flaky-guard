@@ -1,0 +1,2 @@
+# flaky-guard has no third-party dependencies.
+# Standard library only: sqlite3, xml.etree.ElementTree, argparse, json, pathlib.

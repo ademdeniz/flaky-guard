@@ -1,0 +1,5 @@
+flaky_guard.db
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store

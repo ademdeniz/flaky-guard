@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.LoginTests" tests="4" failures="2" errors="0" skipped="0" time="13.1">
+  <testcase name="testLoginWithValidCredentials" classname="com.example.LoginTests" time="2.0"/>
+  <testcase name="testLoginWithInvalidPassword"  classname="com.example.LoginTests" time="1.7">
+    <failure type="org.testng.AssertionError" message="Expected 401 but got 200">
+      Expected response code 401 for invalid password but received 200.
+    </failure>
+  </testcase>
+  <testcase name="testLogout"                    classname="com.example.LoginTests" time="3.0"/>
+  <testcase name="testSessionTimeout"            classname="com.example.LoginTests" time="6.4">
+    <failure type="org.openqa.selenium.NoSuchElementException" message="Unable to locate element: #session-banner">
+      Expected session timeout banner to appear but element was not found.
+      Selector: #session-banner
+    </failure>
+  </testcase>
+</testsuite>

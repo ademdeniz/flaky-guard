@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.LoginTests" tests="4" failures="0" errors="1" skipped="0" time="11.9">
+  <testcase name="testLoginWithValidCredentials" classname="com.example.LoginTests" time="2.3"/>
+  <testcase name="testLoginWithInvalidPassword"  classname="com.example.LoginTests" time="1.9"/>
+  <testcase name="testLogout"                    classname="com.example.LoginTests" time="2.9">
+    <error type="java.lang.NullPointerException" message="Null response from logout endpoint">
+      java.lang.NullPointerException: Null response from logout endpoint
+        at com.example.LoginTests.testLogout(LoginTests.java:87)
+    </error>
+  </testcase>
+  <testcase name="testSessionTimeout" classname="com.example.LoginTests" time="4.8"/>
+</testsuite>
