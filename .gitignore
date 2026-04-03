@@ -1,4 +1,6 @@
 flaky_guard.db
+flaky_guard.db-shm
+flaky_guard.db-wal
 __pycache__/
 *.pyc
 *.pyo
